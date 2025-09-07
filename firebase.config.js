@@ -11,13 +11,14 @@ import { getStorage } from "firebase/storage";
 // https://firebase.google.com/docs/web/setup#available-libraries
 
 // Your web app's Firebase configuration
+console.log("api", import.meta.env.VITE_FIREBASE_API_KEY);
 const firebaseConfig = {
-  apiKey: "AIzaSyCd4lBDnyEsGZEcAHxR1wPkgcV3bcJCipE",
-  authDomain: "wa-clone-6f429.firebaseapp.com",
-  projectId: "wa-clone-6f429",
-  storageBucket: "wa-clone-6f429.appspot.com",
-  messagingSenderId: "691640061422",
-  appId: "1:691640061422:web:41d953937cdf459bee52ff"
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+  appId: import.meta.env.VITE_FIREBASE_APP_ID
 };
 
 // Initialize Firebase
